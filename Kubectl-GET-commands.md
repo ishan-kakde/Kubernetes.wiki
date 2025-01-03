@@ -4,10 +4,15 @@ kubectl version<br>
 kubectl version --client<br>
 kubectl cluster-info<br>
 
-**pods, nodes, deploy, rs commands** - 
+**pods, nodes, deploy, replicaset commands** - 
 
 kubectl get pods<br>
+kubectl get po<br>
+kubectl get po -A<br>
+
 kubectl get nodes<br>
+kubectl get no<br>
+kubectl get no -A<br>
 
 kubectl get service<br>
 kubectl get svc<br>
