@@ -67,7 +67,7 @@ once enabled, run below commands to verify -
 <br>
 <br>
 
-Or cluster can be installed separately using minikube - 
+Or cluster can be installed separately using minikube. Minikube is a local Kubernetes cluster - 
 
 **_brew install minikube_**
 
@@ -76,8 +76,11 @@ once installed start minikube by assigning the driver which can be **docker, vir
 **_minikube start --driver=docker_**
 
 
+<br>
+<br>
+<br>
 
-**Reference - **<br>
+**References** - <br>
 _Installation_ - https://kubernetes.io/docs/tasks/tools/<br>
 _Kubernetes Tutorial_ - https://kubernetes.io/docs/tutorials/kubernetes-basics/<br>
 _Minikube Install_ - https://minikube.sigs.k8s.io/docs/start/?arch=%2Fmacos%2Fx86-64%2Fstable%2Fbinary+download<br>
