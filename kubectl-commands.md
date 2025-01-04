@@ -2,10 +2,18 @@
 
 kubectl run nginx --image nginx<br>
 kubectl run nginx --image=nginx<br>
+kubectl run nginx --image=nginx -n=dev_namespace<br>
 
 kubectl run redis --image=redis --dry-run=client -o yaml<br>
 kubectl run redis --image=redis --dry-run=client -o yaml > pod-definition.yaml (creates a pod definition / manifest file)<br>
+
 kubectl create -f pod-definition.yaml<br>
+kubectl create -f deployment-definition.yaml<br>
+kubectl create -f replicaset-definition.yaml<br>
+
+kubectl create namespace [namespace-name]<br>
+
+kubectl create service -> commands to be added check course #32 
 
 
 
@@ -13,7 +21,7 @@ kubectl create -f pod-definition.yaml<br>
 ### **edit**  
 
 kubectl edit pod [pod-name] _(this command opens an VI editor to make modifications)_<br>
-kubectl edit rs [replicaset-name]<br>
+kubectl edit rs [replicaset-name] _delete old pods for the change to take effect, new pods will automatically recreated <br>_
 
 _Or_<br>
 _If the pod definition file is available, update the file using VI editor and then execute below command_
@@ -79,6 +87,7 @@ kubectl explain replicaset<br>
 
 kubectl get pod [pod-name] -o yaml > pod-definition.yaml (_fetch definition of an existing pod_)<br>
 kubectl run redis --image=redis --dry-run=client -o yaml > pod-definition.yaml (_creates a pod definition / manifest file_)<br>
+kubectl create deployment nginx-deploy --image=nginx --replicas=4 --dry-run -o yaml > deployment-definition.yaml<br> 
 
 ### **change kubectl output format**  
 
@@ -95,4 +104,13 @@ kubectl get pod [pod-name] **-o yaml** (converts plaintext to yaml)<br>
 
 kubectl delete pod [pod-name]<br>
 kubectl delete replicaset [rs-name]<br>
+
+### **scale**
+kubectl scale rs [replica-set-name] --replicas=5<br>
+_Or use edit command and update the replicaset._<br>
+kubectl edit rs [replicaset-name] (_VI editor_)
+
+
+### **help**
+kubectl create deployment --help
 
