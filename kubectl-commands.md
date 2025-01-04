@@ -1,4 +1,4 @@
-###  **create commands**  
+###  **create**  
 
 kubectl run nginx --image nginx<br>
 kubectl run nginx --image=nginx<br>
@@ -10,7 +10,7 @@ kubectl create -f pod-definition.yaml<br>
 
 
 
-### **edit commands**  
+### **edit**  
 
 kubectl edit pod [pod-name] _(this command opens an VI editor to make modifications)_
 
@@ -26,13 +26,13 @@ kubectl get pod [pod-name] -o yaml > pod-definition.yaml<br>
 kubectl create -f pod-definition.yaml<br> 
 
 
-### **version commands**
+### **version**
 
 kubectl version<br>
 kubectl version --client<br>
 kubectl cluster-info<br>
 
-### **get commands**  
+### **get**  
 
 kubectl get pods<br>
 kubectl get po<br>
@@ -62,11 +62,16 @@ kubectl get pods --namespace=[namespace_name]<br>
 kubectl get service -n=[namespace_name]<br>
 kubectl get pods --all-namespaces or -A<br>
 
-### **describe & explain commands** 
+### **describe** 
 
 kubectl describe pod [pod-name] (_to fetch all the details about the pod_)<br>
 kubectl describe replicaset [replicaset-name]<br>
 
+### **explain**
+
+kubectl explain [command]<br>
+ex.<br>
+kubectl explain pod<br>
 kubectl explain replicaset<br>
 
 ### **create definition yaml file**  
@@ -85,7 +90,7 @@ kubectl get pod [pod-name] **-o name** (prints only the name of the resource)<br
 kubectl get pod [pod-name] **-o wide** (output in plaintext with additional information)<br>
 kubectl get pod [pod-name] **-o yaml** (converts plaintext to yaml)<br>
 
-### **delete commands**  
+### **delete**  
 
 kubectl delete pod [pod-name]<br>
 
