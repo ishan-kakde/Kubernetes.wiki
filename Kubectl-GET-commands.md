@@ -1,4 +1,4 @@
-###  **create commands** - 
+###  **create commands**  
 
 kubectl run nginx --image nginx<br>
 kubectl run nginx --image=nginx<br>
@@ -9,7 +9,7 @@ kubectl create -f pod-definition.yaml<br>
 
 
 
-### **edit commands** - 
+### **edit commands**  
 
 kubectl edit pod [pod-name] _(this command opens an VI editor to make modifications)_
 
@@ -19,13 +19,13 @@ _update the pod-definition file using VI editor and then execute below command_
 kubectl apply -f pod-definition.yaml<br>
 
 
-### **version commands -**
+### **version commands**
 
 kubectl version<br>
 kubectl version --client<br>
 kubectl cluster-info<br>
 
-### **get commands** - 
+### **get commands**  
 
 kubectl get pods<br>
 kubectl get po<br>
@@ -48,26 +48,26 @@ kubectl get rs<br>
 
 kubectl get all
 
-### **namespaces** -
+### **namespaces** 
 
 kubectl get namespaces<br>
 kubectl get pods --namespace=[namespace_name]<br>
 kubectl get service -n=[namespace_name]<br>
 kubectl get pods --all-namespaces or -A<br>
 
-### **describe & explain commands** -
+### **describe & explain commands** 
 
 kubectl describe pod [pod-name] (_to fetch all the details about the pod_)<br>
 kubectl describe replicaset [replicaset-name]<br>
 
 kubectl explain replicaset<br>
 
-### **create definition yaml file** - 
+### **create definition yaml file**  
 
 kubectl get pod [pod-name] -o yaml > pod-definition.yaml (_fetch definition of an existing pod_)<br>
 kubectl run redis --image=redis --dry-run=client -o yaml > pod-definition.yaml (_creates a pod definition / manifest file_)<br>
 
-### **change kubectl output format** - 
+### **change kubectl output format**  
 
 kubectl command's output is in plain text by default which can be changed.<br>
 **pseudo command** - kubectl [command] [type] [name] -o [output-format]<br>
@@ -78,7 +78,7 @@ kubectl get pod [pod-name] **-o name** (prints only the name of the resource)<br
 kubectl get pod [pod-name] **-o wide** (output in plaintext with additional information)<br>
 kubectl get pod [pod-name] **-o yaml** (converts plaintext to yaml)<br>
 
-### **delete commands** - 
+### **delete commands**  
 
 kubectl delete pod [pod-name]<br>
 
