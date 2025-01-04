@@ -3,7 +3,7 @@
 kubectl run nginx --image nginx<br>
 kubectl run nginx --image=nginx<br>
 
-kubectl run redis --image=redis --dry-run=client -o yaml > pod-definition.yaml (creates a pod definition / manifest file)
+kubectl run redis --image=redis --dry-run=client -o yaml > pod-definition.yaml (creates a pod definition / manifest file)<br>
 kubectl create -f pod-definition.yaml<br>
 
 
