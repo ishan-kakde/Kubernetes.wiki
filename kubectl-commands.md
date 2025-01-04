@@ -36,6 +36,9 @@ _If the pod definition file is **not** available, use current pod to generate fi
 kubectl get pod [pod-name] -o yaml > pod-definition.yaml<br>
 kubectl create -f pod-definition.yaml<br> 
 
+### **replace**
+
+kubectl replace --force -f updated-pod-definition.yaml _(this command deletes the existing pod and creates a new pod per the updated definition file)_<br>
 
 ### **version**
 
