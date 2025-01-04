@@ -12,7 +12,8 @@ kubectl create -f pod-definition.yaml<br>
 
 ### **edit**  
 
-kubectl edit pod [pod-name] _(this command opens an VI editor to make modifications)_
+kubectl edit pod [pod-name] _(this command opens an VI editor to make modifications)_<br>
+kubectl edit rs [replicaset-name]<br>
 
 _Or_<br>
 _If the pod definition file is available, update the file using VI editor and then execute below command_
@@ -93,4 +94,5 @@ kubectl get pod [pod-name] **-o yaml** (converts plaintext to yaml)<br>
 ### **delete**  
 
 kubectl delete pod [pod-name]<br>
+kubectl delete replicaset [rs-name]<br>
 
