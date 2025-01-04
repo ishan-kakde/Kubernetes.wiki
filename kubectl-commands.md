@@ -89,7 +89,7 @@ kubectl get pod [pod-name] -o yaml > pod-definition.yaml (_fetch definition of a
 kubectl run redis --image=redis --dry-run=client -o yaml > pod-definition.yaml (_creates a pod definition / manifest file_)<br>
 kubectl create deployment nginx-deploy --image=nginx --replicas=4 --dry-run -o yaml > deployment-definition.yaml<br> 
 
-### **change kubectl output format**  
+### **kubectl output format**  
 
 kubectl command's output is in plain text by default which can be changed.<br>
 **pseudo command** - kubectl [command] [type] [name] -o [output-format]<br>
