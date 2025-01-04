@@ -23,6 +23,8 @@ kubectl create service -> commands to be added check course #32
 kubectl edit pod [pod-name] _(this command opens an VI editor to make modifications)_<br>
 kubectl edit rs [replicaset-name] _delete old pods for the change to take effect, new pods will automatically recreated <br>_
 
+kubectl edit deployment [deployment-name]  _(since the pod template is child to deployment, with every change deployment will automatically delete old pod and create new pod with new changes)_<br>
+
 _Or_<br>
 _If the pod definition file is available, update the file using VI editor and then execute below command_
 
