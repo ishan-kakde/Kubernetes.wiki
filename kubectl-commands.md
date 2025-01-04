@@ -15,9 +15,15 @@ kubectl create -f pod-definition.yaml<br>
 kubectl edit pod [pod-name] _(this command opens an VI editor to make modifications)_
 
 _Or_<br>
-_update the pod-definition file using VI editor and then execute below command_
+_If the pod definition file is available, update the file using VI editor and then execute below command_
 
 kubectl apply -f pod-definition.yaml<br>
+
+_Or_<br>
+_If the pod definition file is **not** available, use current pod to generate file and then make changes, then delete pod and recreate_
+
+kubectl get pod [pod-name] -o yaml > pod-definition.yaml<br>
+kubectl create -f pod-definition.yaml<br> 
 
 
 ### **version commands**
