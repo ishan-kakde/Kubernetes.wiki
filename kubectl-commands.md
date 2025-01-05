@@ -108,6 +108,7 @@ kubectl get pod [pod-name] **-o yaml** (converts plaintext to yaml)<br>
 ### **delete**  
 
 kubectl delete pod [pod-name]<br>
+kubectl delete pod [pod-name] --force _(to delete pod faster - not recommended to use in production)_<br>
 kubectl delete replicaset [rs-name]<br>
 
 ### **scale**
