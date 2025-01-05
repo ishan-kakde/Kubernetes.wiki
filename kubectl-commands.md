@@ -15,7 +15,8 @@ kubectl create namespace [namespace-name]<br>
 
 kubectl create service -> commands to be added check course #32 
 
-
+### **exec**
+kubectl exec [ubuntu-pod] -- whoami _(execute command run command inside the container)_ 
 
 
 ### **edit**  
