@@ -9,6 +9,8 @@ kubectl run redis --image=redis --dry-run=client -o yaml > pod-definition.yaml (
 
 kubectl create -f pod-definition.yaml<br>
 kubectl create -f deployment-definition.yaml<br>
+kubectl create deployment httpd-frontend --image=httpd:2.4-alpine --replicas=3
+kubectl create deployment httpd-frontend --image=httpd:2.4-alpine --replicas=3 --dry-run=client -o yaml > deployment-definition.yaml
 kubectl create -f replicaset-definition.yaml<br>
 
 kubectl create namespace [namespace-name]<br>
